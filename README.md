@@ -1,4 +1,4 @@
-# 🛒 Proyecto Urban Grocers API Automation
+#  Proyecto Urban Grocers API Automation
 ## Descripción del proyecto
 Urban Grocers es una aplicación de servicios de entrega que permite a los usuarios realizar pedidos de productos de forma rápida y sencilla desde su dispositivo. La plataforma gestiona el proceso completo, desde la selección de productos hasta la confirmación del pedido.
 
